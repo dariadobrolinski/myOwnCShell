@@ -1,7 +1,11 @@
-build/*
 *.o
 *.a
 *.dSYM/
 compile_commands.json
 mysh
 notes.txt
+.vscode
+*.sh
+PLAN.MD
+tools/
+build/
